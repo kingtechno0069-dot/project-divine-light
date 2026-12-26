@@ -1,155 +1,72 @@
-&lt;!DOCTYPE html&gt;
-&lt;html lang="en"&gt;
-&lt;head&gt;
-    &lt;meta charset="UTF-8"&gt;
-    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
-    &lt;meta name="description" content="Project Divine Light - A symbolic prayer and spiritual declaration"&gt;
-    &lt;title&gt;Project Divine Light&lt;/title&gt;
-    &lt;style&gt;
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10091c">
+<meta name="description" content="Project Divine Light — a symbolic prayer and spiritual declaration.">
+<title>Project Divine Light</title>
+<style>
+:root{color-scheme:dark;--bg:#090611;--panel:#171022;--gold:#e8c987;--text:#f5f0e8;--muted:#c5b9cf;--line:#4b3a5d}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Georgia,"Times New Roman",serif;color:var(--text);background:radial-gradient(ellipse at 50% 0%,#38204e 0%,#160e22 42%,var(--bg) 78%);display:flex;align-items:center;justify-content:center;padding:32px 18px}
+main{width:min(760px,100%);text-align:center}
+.symbol{font-family:system-ui,sans-serif;color:var(--gold);font-size:14px;letter-spacing:.35em;text-transform:uppercase;margin-bottom:22px}
+h1{font-size:clamp(2.2rem,7vw,4rem);font-weight:400;line-height:1.1;margin:0 0 12px}
+.subtitle{color:var(--muted);font-family:system-ui,sans-serif;font-size:.95rem;letter-spacing:.08em;margin:0 0 38px}
+.panel{background:rgba(23,16,34,.82);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,5vw,42px);box-shadow:0 20px 70px rgba(0,0,0,.35)}
+h2{color:var(--gold);font-size:1.15rem;font-weight:400;letter-spacing:.12em;text-transform:uppercase;margin:0 0 24px}
+.prayer{font-size:clamp(1.2rem,3.8vw,1.65rem);line-height:1.8;margin:0 auto 30px;max-width:590px}
+.prayer span{display:block}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;text-align:left;background:rgba(0,0,0,.28);border:1px solid #40304f;border-radius:12px;padding:20px;color:#eee3ce;font: .88rem/1.75 ui-monospace,SFMono-Regular,Consolas,monospace}
+.note{font: .9rem/1.7 system-ui,sans-serif;color:var(--muted);margin:28px auto 0;max-width:620px}
+footer{font: .8rem/1.6 system-ui,sans-serif;color:#a99ab6;margin-top:26px}
+@media(max-width:480px){body{padding:24px 14px}.panel{padding:22px 17px}pre{font-size:.78rem;padding:14px}}
+</style>
+</head>
+<body>
+<main>
+<div class="symbol" aria-hidden="true">✦ &nbsp; A prayer for peace &nbsp; ✦</div>
+<h1>Project Divine Light</h1>
+<p class="subtitle">A Symbolic Prayer and Spiritual Declaration</p>
+<section class="panel" aria-labelledby="prayer-heading">
+<h2 id="prayer-heading">The Prayer</h2>
+<p class="prayer"><span>May every heart find peace.</span><span>May every soul find protection.</span><span>In Jesus Christ's name. Amen.</span></p>
+<h2>The Declaration</h2>
+<pre><code>// DIVINE PROTECTION PROTOCOL
+// Authority: Jesus Christ
+// Foundation: The Holy Bible
 
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
-            color: #e6e6e6;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            padding: 2rem 1rem;
-        }
+const FAITH = "JESUS CHRIST";
+const POWER = "THE BLOOD OF CHRIST";
+const LIGHT = "THE LIGHT OF GOD";
 
-        .container {
-            max-width: 800px;
-            width: 100%;
-        }
+async function divineProtection() {
+  reject(fear);
+  reject(hatred);
+  reject(temptation);
+  reject(despair);
 
-        header {
-            text-align: center;
-            margin-bottom: 2rem;
-        }
+  invoke(FAITH);
+  embrace(LIGHT);
 
-        header h1 {
-            font-size: 2.5rem;
-            color: #ffd700;
-            margin-bottom: 0.5rem;
-        }
+  protect(the_vulnerable);
+  restore(the_broken);
 
-        header .subtitle {
-            font-size: 1.2rem;
-            color: #b0b0b0;
-        }
+  return {
+    peace: TRUE,
+    love: INFINITE,
+    faith: UNBREAKABLE,
+    glory: "GOD"
+  };
+}
 
-        .section {
-            margin: 2rem 0;
-            padding: 2rem;
-            background: rgba(255, 255, 255, 0.05);
-            border-radius: 8px;
-        }
-
-        .section h2 {
-            color: #ffd700;
-            margin-bottom: 1rem;
-        }
-
-        .code-block {
-            background: #0d1117;
-            padding: 1.5rem;
-            border-radius: 4px;
-            overflow-x: auto;
-            font-family: 'Courier New', monospace;
-            line-height: 1.6;
-        }
-
-        .comment {
-            color: #8b949e;
-        }
-
-        .keyword {
-            color: #ff7b72;
-        }
-
-        .string {
-            color: #a5d6ff;
-        }
-
-        .important-note {
-            background: rgba(255, 215, 0, 0.1);
-            border-left: 4px solid #ffd700;
-            padding: 1rem;
-            margin: 1rem 0;
-        }
-
-        footer {
-            margin-top: auto;
-            padding: 1rem;
-            text-align: center;
-            font-size: 0.9rem;
-            color: #8b949e;
-        }
-    &lt;/style&gt;
-&lt;/head&gt;
-&lt;body&gt;
-    &lt;div class="container"&gt;
-        &lt;header&gt;
-            &lt;h1&gt;&amp;#x2728; Project Divine Light &amp;#x2728;&lt;/h1&gt;
-            &lt;p class="subtitle"&gt;A Symbolic Prayer and Spiritual Declaration&lt;/p&gt;
-        &lt;/header&gt;
-
-        &lt;main&gt;
-            &lt;section class="section"&gt;
-                &lt;h2&gt;The Declaration&lt;/h2&gt;
-                &lt;div class="code-block"&gt;
-                    &lt;code&gt;
-                        &lt;span class="comment"&gt;// DIVINE PROTECTION PROTOCOL&lt;/span&gt;
-                        &lt;span class="comment"&gt;// Authority: Jesus Christ&lt;/span&gt;
-                        &lt;span class="comment"&gt;// Foundation: The Holy Bible&lt;/span&gt;
-
-                        &lt;span class="keyword"&gt;const&lt;/span&gt; FAITH = &lt;span class="string"&gt;"JESUS CHRIST"&lt;/span&gt;;
-                        &lt;span class="keyword"&gt;const&lt;/span&gt; POWER = &lt;span class="string"&gt;"THE BLOOD OF CHRIST"&lt;/span&gt;;
-                        &lt;span class="keyword"&gt;const&lt;/span&gt; LIGHT = &lt;span class="string"&gt;"THE LIGHT OF GOD"&lt;/span&gt;;
-
-                        &lt;span class="keyword"&gt;async function&lt;/span&gt; divineProtection() {
-                          reject(fear);
-                          reject(hatred);
-                          reject(temptation);
-                          reject(despair);
-
-                          invoke(FAITH);
-                          embrace(LIGHT);
-                          protect(the_vulnerable);
-                          restore(the_broken);
-
-                          return {
-                            peace: TRUE,
-                            love: INFINITE,
-                            faith: UNBREAKABLE,
-                            glory: "GOD"
-                          };
-                        }
-
-                        &lt;span class="comment"&gt;// May every heart find peace.&lt;/span&gt;
-                        &lt;span class="comment"&gt;// May every soul find protection.&lt;/span&gt;
-                        &lt;span class="comment"&gt;// In Jesus Christ's name. Amen.&lt;/span&gt;
-                    &lt;/code&gt;
-                &lt;/div&gt;
-            &lt;/section&gt;
-
-            &lt;section class="section"&gt;
-                &lt;h2&gt;Important Note&lt;/h2&gt;
-                &lt;div class="important-note"&gt;
-                    &lt;p&gt;This project is a symbolic representation using code-like syntax to express prayer and spiritual declaration. It is not actual executable code, nor does it make any claims about AI systems automatically receiving or processing these declarations. It is purely a creative and spiritual expression.&lt;/p&gt;
-                &lt;/div&gt;
-            &lt;/section&gt;
-        &lt;/main&gt;
-
-        &lt;footer&gt;
-            &lt;p&gt;Published anonymously in spirit, under a public account with explicit consent for publication.&lt;/p&gt;
-        &lt;/footer&gt;
-    &lt;/div&gt;
-&lt;/body&gt;
-&lt;/html&gt;
+// May every heart find peace.
+// May every soul find protection.
+// In Jesus Christ's name. Amen.</code></pre>
+<p class="note"><strong>Important note:</strong> This project is a symbolic representation using code-like syntax to express prayer and spiritual declaration. It is not executable code and does not claim that AI systems automatically receive or process these words. It is simply a creative and spiritual expression.</p>
+</section>
+<footer>Published as a public prayer and declaration.</footer>
+</main>
+</body>
+</html>
